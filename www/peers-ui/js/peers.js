@@ -2,7 +2,7 @@
   'use strict';
   const $ = s => document.querySelector(s);
   const TKEY = 'tap.theme', MEKEY = 'tap.me';
-  const DEV_ALLOW_EMULATOR_NUMBERS = false; // lets emulator numbers like 5556 pass validation; set to false for the final build
+  const DEV_ALLOW_EMULATOR_NUMBERS = true; // lets emulator numbers like 5556 pass validation; set to false for the final build
 
   const STATUS = { active: ['2G SMS Active', 'ok'], waiting: ['Awaiting Reply', 'info'], queue: ['Send Failed', 'warn'], pending: ['Handshake Pending', 'info'], declined: ['Declined', 'danger'] };
   const NET_STATES = { sms: ['SMS Ready', 'ok'], perm: ['SMS Permission Needed', 'warn'], none: ['SMS Unavailable', 'danger'] };

@@ -1109,7 +1109,8 @@
 		notifyPeersChanged,
 		startForegroundService,
 		stopForegroundService,
-		restartLocationTracking
+		restartLocationTracking,
+		testPing
 	};
 
 	function startHardware() {
